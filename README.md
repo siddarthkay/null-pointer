@@ -1,16 +1,21 @@
-<p align="center">
-  <img src="docs/playstore/icon-512.png" width="128" alt="null-pointer logo">
-</p>
-
-<h1 align="center">null-pointer</h1>
+<h1 align="center">
+  <img src="docs/logo.png" alt="" width="64" align="absmiddle"/>&nbsp;null-pointer
+</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_Store-coming_soon-lightgrey?style=for-the-badge&logo=apple" alt="App Store: coming soon">
-  <img src="https://img.shields.io/badge/Google_Play-coming_soon-lightgrey?style=for-the-badge&logo=googleplay" alt="Google Play: coming soon">
-  <img src="https://img.shields.io/badge/F--Droid-coming_soon-lightgrey?style=for-the-badge&logo=fdroid" alt="F-Droid: coming soon">
+  A native iOS and Android client for <a href="https://dev-null.sh">devnull</a>, the social network for developers drawn as a git log. Built with Expo and React Native.
 </p>
 
-A native iOS and Android client for [devnull](https://dev-null.sh), the social network for developers drawn as a git log. Built with Expo and React Native.
+<p align="center">
+  <a href="https://apps.apple.com/us/app/null-pointer/id6825179027"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="44" align="middle"/></a>
+  <a href="https://f-droid.org/packages/com.siddarthkay.nullpointer/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="64" align="middle"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/siddarthkay/null-pointer/actions/workflows/master.yml"><img src="https://github.com/siddarthkay/null-pointer/actions/workflows/master.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/siddarthkay/null-pointer/releases/latest"><img src="https://img.shields.io/github/v/release/siddarthkay/null-pointer?label=release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MPL--2.0-blue.svg" alt="License: MPL-2.0"></a>
+</p>
 
 null-pointer is an independent client and is not affiliated with devnull. The devnull name and mark belong to devnull. The idea of a mobile client came from [simonhamp/devnull-mobile](https://github.com/simonhamp/devnull-mobile); this app is a separate codebase.
 
