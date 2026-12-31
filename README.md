@@ -15,6 +15,10 @@ A native iOS and Android client for [devnull](https://dev-null.sh), the social n
 null-pointer is an independent client and is not affiliated with devnull. The devnull name and mark belong to devnull. The idea of a mobile client came from [simonhamp/devnull-mobile](https://github.com/simonhamp/devnull-mobile); this app is a separate codebase.
 
 <p align="center">
+  <a href="https://bladerunner.sh"><img src="docs/bladerunner-banner.jpg" alt="null-pointer is built and tested on BladeRunner, drop-in macOS and Linux runners for GitHub Actions" width="720"/></a>
+</p>
+
+<p align="center">
   <img src="docs/screenshots/log.png" width="200" alt="The log">
   <img src="docs/screenshots/commit.png" width="200" alt="A commit and its replies">
   <img src="docs/screenshots/notifications.png" width="200" alt="Notifications">
